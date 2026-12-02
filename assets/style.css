@@ -177,3 +177,85 @@ article.body blockquote {
   .article-head h1 { font-size: 1.35rem; }
   body { font-size: 16px; }
 }
+
+/* ===== شريط آخر الأخبار ===== */
+.ticker {
+  background: #17202a; color: #e8ecf1; overflow: hidden;
+  display: flex; align-items: center; gap: 0;
+  border-bottom: 2px solid var(--amber);
+  position: relative; z-index: 40;
+}
+.ticker-label {
+  flex-shrink: 0; background: var(--amber); color: #fff; font-weight: 700;
+  padding: 8px 16px; font-size: .85rem; z-index: 2;
+}
+.ticker-track {
+  display: flex; direction: ltr; white-space: nowrap;
+  animation: tickerMove 45s linear infinite;
+  will-change: transform;
+}
+.ticker-half { display: flex; }
+.ticker-item {
+  direction: rtl; color: #e8ecf1; font-size: .88rem;
+  padding: 8px 28px; display: inline-flex; align-items: center; gap: 8px;
+}
+.ticker-item:hover { color: #7fd4bd; text-decoration: none; }
+.ticker-tag {
+  background: var(--accent); color: #fff; border-radius: 999px;
+  font-size: .7rem; font-weight: 700; padding: 1px 10px;
+}
+@keyframes tickerMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ===== السلايدر ===== */
+.slider { position: relative; overflow: hidden; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(20,30,40,.12); }
+.slider-track { display: flex; transition: transform .6s cubic-bezier(.22,.9,.3,1); }
+.slide { flex: 0 0 100%; position: relative; }
+.slide img { width: 100%; height: 380px; object-fit: cover; display: block; }
+.slide-caption {
+  position: absolute; inset-inline: 0; bottom: 0;
+  background: linear-gradient(to top, rgba(10,15,20,.88), transparent);
+  color: #fff; padding: 60px 26px 22px;
+}
+.slide-caption .cat { display: inline-block; font-size: .75rem; font-weight: 700; background: var(--amber); padding: 2px 12px; border-radius: 999px; margin-bottom: 8px; }
+.slide-caption h3 { font-size: 1.25rem; line-height: 1.55; font-weight: 800; }
+.slide-caption h3 a { color: #fff; }
+.slide-caption h3 a:hover { color: #ffd98a; text-decoration: none; }
+.slider-btn {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(255,255,255,.9); color: var(--ink); font-size: 1.2rem; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  transition: background .15s;
+}
+.slider-btn:hover { background: var(--amber); color: #fff; }
+.slider-prev { inset-inline-start: 14px; }
+.slider-next { inset-inline-end: 14px; }
+.slider-dots { position: absolute; bottom: 12px; inset-inline-start: 20px; display: flex; gap: 7px; }
+.slider-dot {
+  width: 9px; height: 9px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(255,255,255,.45); transition: all .2s;
+}
+.slider-dot.active { background: var(--amber); transform: scale(1.35); }
+@media (max-width: 640px) { .slide img { height: 240px; } .slide-caption h3 { font-size: 1rem; } }
+
+/* ===== أنيميشن الظهور والتكبير ===== */
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.22,.9,.3,1); }
+.reveal-zoom { transform: translateY(26px) scale(.94); }
+.reveal.in { opacity: 1; transform: none; }
+.reveal img { transition: transform .6s cubic-bezier(.22,.9,.3,1); }
+.reveal.in img { animation: imgZoom .9s cubic-bezier(.22,.9,.3,1); }
+@keyframes imgZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .ticker-track { animation-duration: 120s; }
+}
+
+/* ===== صور الكروت والمقالات ===== */
+.card-img { margin: -22px -22px 6px; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+.card-img img { width: 100%; height: 170px; object-fit: cover; display: block; transition: transform .5s ease; }
+.card:hover .card-img img { transform: scale(1.06); }
+.article-hero { margin: 18px 0 6px; border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 28px rgba(20,30,40,.14); }
+.article-hero img { width: 100%; max-height: 430px; object-fit: cover; display: block; }
+article.body figure { margin: 24px 0; border-radius: var(--radius); overflow: hidden; box-shadow: 0 8px 22px rgba(20,30,40,.1); }
+article.body figure img { width: 100%; display: block; }
+figcaption { background: #f1efe9; color: var(--muted); font-size: .8rem; padding: 8px 14px; }

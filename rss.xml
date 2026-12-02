@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ورشة AI — الذكاء الاصطناعي لصانع المحتوى العربي</title>
+    <link>https://volex960.github.io/warsha-ai/</link>
+    <description>أدوات ذكاء اصطناعي مُختبرة عمليًا، شروحات صناعة محتوى، ومسارات دخل حقيقية — بالعربية ومن تجربة مباشرة.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 02 Dec 2026 20:30:00 +0200</lastBuildDate>
+    <atom:link href="https://volex960.github.io/warsha-ai/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>كيف تبني قناة يوتيوب كاملة بالذكاء الاصطناعي: الخطة العملية من الفكرة إلى أول ١٠٠٠ مشترك</title>
+      <link>https://volex960.github.io/warsha-ai/articles/youtube-channel-ai-playbook.html</link>
+      <guid>https://volex960.github.io/warsha-ai/articles/youtube-channel-ai-playbook.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0200</pubDate>
+      <description>خطة خطوة بخطوة من تجربة مباشرة: اختيار النيتش، السيناريو، توليد الفيديو، الصوت، المصغرات، وجدول النشر الذي يصنع الفرق فعلًا.</description>
+    </item>
+    <item>
+      <title>توليد فيديو عربي بالذكاء الاصطناعي: ما الذي يعمل فعلًا من مصر وما الذي يضيّع وقتك</title>
+      <link>https://volex960.github.io/warsha-ai/articles/arabic-ai-video-tools-tested.html</link>
+      <guid>https://volex960.github.io/warsha-ai/articles/arabic-ai-video-tools-tested.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:05:00 +0200</pubDate>
+      <description>دروس من شهور تجربة يومية: مشكلة النصوص العربية، فخ الخطط المجانية، حاجز الدفع، ومعايير الاختيار التي نوصي بها قبل أن تدفع جنيهًا واحدًا.</description>
+    </item>
+    <item>
+      <title>الربح من الذكاء الاصطناعي في مصر بدون بطاقة ائتمانية: ٦ مسارات حقيقية و٣ أوهام منتشرة</title>
+      <link>https://volex960.github.io/warsha-ai/articles/ai-income-egypt-no-credit-card.html</link>
+      <guid>https://volex960.github.io/warsha-ai/articles/ai-income-egypt-no-credit-card.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:10:00 +0200</pubDate>
+      <description>فودافون كاش وإنستاباي وعملاء مباشرون ومنصات فريلانس: خريطة صريحة بما جرّبناه، وما يعوقه، وكيف تتلافى العوائق.</description>
+    </item>
+    <item>
+      <title>لماذا تفشل البرومبتات المترجمة؟ وكيف تكتب برومبت بالعربية يعطي نتائج احترافية</title>
+      <link>https://volex960.github.io/warsha-ai/articles/arabic-prompts-that-work.html</link>
+      <guid>https://volex960.github.io/warsha-ai/articles/arabic-prompts-that-work.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:15:00 +0200</pubDate>
+      <description>متى تكتب بالعربية ومتى بالإنجليزية؟ بنية البرومبت الناجح، وأمثلة قبل/بعد من مشاريع حقيقية.</description>
+    </item>
+    <item>
+      <title>يوتيوب يختبر «Ask YouTube» المدعومة بـGemini: ماذا تعني لصانع المحتوى العربي؟</title>
+      <link>https://volex960.github.io/warsha-ai/articles/youtube-ask-youtube-gemini.html</link>
+      <guid>https://volex960.github.io/warsha-ai/articles/youtube-ask-youtube-gemini.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:20:00 +0200</pubDate>
+      <description>المشاهد سيسأل الفيديو مباشرة. تحليل عملي: ماذا يتغير في العناوين والفصول والاحتفاظ بالمشاهد، وماذا تفعل من اليوم.</description>
+    </item>
+  </channel>
+</rss>

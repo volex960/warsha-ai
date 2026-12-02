@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://volex960.github.io/warsha-ai/sitemap.xml
